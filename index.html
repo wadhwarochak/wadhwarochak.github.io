@@ -30,6 +30,19 @@
       color: inherit;
       text-decoration: none;
     }
+  
+    /* Mobile: show dropdown only, hide desktop filter buttons */
+
+    @media (max-width: 580px) {
+      .projects .filter-list {
+        display: none !important;
+      }
+
+      .projects .filter-select-box {
+        display: block !important;
+      }
+    }
+
   </style>
       <style>
     a[href^="tel:"] {

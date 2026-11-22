@@ -44,6 +44,184 @@
     }
   </style>
   
+
+  <style id="project-filter-polish">
+    /* Project category filters – coordinated desktop and mobile styling */
+    .projects .filter-list {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 0 0 18px;
+      padding: 0;
+    }
+
+    .projects .filter-item button {
+      min-height: 34px;
+      padding: 7px 13px;
+      border: 1px solid #3a3a3a;
+      border-radius: 8px;
+      background: #222222;
+      color: #d0d0d0;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1;
+      cursor: pointer;
+      transition: background .2s ease, border-color .2s ease,
+                  color .2s ease, transform .2s ease;
+    }
+
+    .projects .filter-item button:hover {
+      color: #f5c85c;
+      border-color: rgba(245, 200, 92, .55);
+      background: #29251d;
+    }
+
+    .projects .filter-item button.active {
+      color: #f5c85c;
+      border-color: rgba(245, 200, 92, .65);
+      background: rgba(245, 200, 92, .10);
+      box-shadow: inset 0 0 0 1px rgba(245, 200, 92, .05);
+    }
+
+    /* Mobile category dropdown – same visual language as desktop tabs */
+    .projects .filter-select-box {
+      position: relative;
+      margin: 0 0 18px;
+    }
+
+    .projects .filter-select {
+      width: 100%;
+      min-height: 42px;
+      padding: 0 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid #45413a;
+      border-radius: 9px;
+      background: #222222;
+      color: #f5c85c;
+      text-align: left;
+      box-shadow: none;
+      transition: border-color .2s ease, background .2s ease;
+    }
+
+    .projects .filter-select:hover,
+    .projects .filter-select-box:focus-within .filter-select {
+      border-color: rgba(245, 200, 92, .65);
+      background: #29251d;
+    }
+
+    .projects .filter-select .select-value {
+      color: #f0f0f0;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .projects .filter-select .select-icon {
+      color: #f5c85c;
+      display: flex;
+      align-items: center;
+    }
+
+    .projects .select-list {
+      z-index: 20;
+      margin-top: 7px;
+      padding: 5px;
+      border: 1px solid #45413a;
+      border-radius: 9px;
+      background: #1d1d1d;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, .38);
+    }
+
+    .projects .select-item button {
+      width: 100%;
+      min-height: 37px;
+      padding: 8px 10px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: #d0d0d0;
+      text-align: left;
+      font: inherit;
+      font-size: 12px;
+      cursor: pointer;
+      transition: color .2s ease, background .2s ease;
+    }
+
+    .projects .select-item button:hover,
+    .projects .select-item button:focus-visible {
+      color: #f5c85c;
+      background: rgba(245, 200, 92, .09);
+      outline: none;
+    }
+
+    @media (max-width: 580px) {
+      .projects .filter-select-box {
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .projects .filter-select {
+        min-height: 44px;
+      }
+
+      .projects .filter-list {
+        gap: 7px;
+      }
+    }
+
+
+    /* Give the default All filter a clearer, premium selected state */
+    .projects .filter-list .filter-item:first-child button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-width: 58px;
+      font-weight: 600;
+    }
+
+    .projects .filter-list .filter-item:first-child button::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      flex: 0 0 10px;
+      border-radius: 2px;
+      background:
+        linear-gradient(#c9a34b, #c9a34b) 0 0 / 4px 4px no-repeat,
+        linear-gradient(#c9a34b, #c9a34b) 6px 0 / 4px 4px no-repeat,
+        linear-gradient(#c9a34b, #c9a34b) 0 6px / 4px 4px no-repeat,
+        linear-gradient(#c9a34b, #c9a34b) 6px 6px / 4px 4px no-repeat;
+      opacity: .9;
+    }
+
+    .projects .filter-list .filter-item:first-child button.active {
+      color: #171717;
+      border-color: #e2bd62;
+      background: linear-gradient(135deg, #f0cf78 0%, #d8ad4e 100%);
+      box-shadow: 0 3px 10px rgba(216, 173, 78, .16),
+                  inset 0 1px 0 rgba(255, 255, 255, .28);
+    }
+
+    .projects .filter-list .filter-item:first-child button.active::before {
+      background:
+        linear-gradient(#242018, #242018) 0 0 / 4px 4px no-repeat,
+        linear-gradient(#242018, #242018) 6px 0 / 4px 4px no-repeat,
+        linear-gradient(#242018, #242018) 0 6px / 4px 4px no-repeat,
+        linear-gradient(#242018, #242018) 6px 6px / 4px 4px no-repeat;
+      opacity: 1;
+    }
+
+    .projects .filter-list .filter-item:first-child button:not(.active):hover {
+      color: #f5c85c;
+      border-color: rgba(245, 200, 92, .65);
+      background: #29251d;
+    }
+  </style>
+
 </head>
 
 <body>

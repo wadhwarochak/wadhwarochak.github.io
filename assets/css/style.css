@@ -1993,3 +1993,20 @@ textarea.form-input::-webkit-resizer { display: none; }
     font-size: 15px;
   }
 }
+
+
+/* MOBILE ONLY - Horizontal spacing */
+@media (max-width: 579px) {
+
+  /* Reduce space between screen edges and panels */
+  main {
+    margin: 15px 8px 75px;
+  }
+
+  /* Reduce internal left/right panel spacing */
+  article {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+}

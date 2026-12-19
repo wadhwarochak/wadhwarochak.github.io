@@ -765,6 +765,30 @@ h2{font-weight:700}
 .project-content p{font-size:9px;line-height:1.55;color:#617084;margin:0 0 5px}
 .project-tech{font-size:8px;line-height:1.5;color:#76513F;font-weight:700}
 .project-symbol{font-size:15px;color:#76513F;background:#F3ECE6;border:1px solid #183B63;border-radius:7px;width:28px;height:28px;display:grid;place-items:center}
+.project-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.project-title-row h4 {
+    margin: 0 0 3px;
+}
+
+.project-github-link {
+    color: #76513F;
+    font-size: 17px;
+    line-height: 1;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.project-github-link:hover {
+    color: #10233F;
+    transform: translateY(-2px);
+}
 .project-result{display:inline-block;margin-left:6px;padding:2px 6px;border:1px solid #183B63;border-radius:20px;color:#345474;font-size:7px;font-weight:800}
 @media(max-width:650px){.category-heading{padding:12px}.category-projects{padding:2px 12px}.project-entry{grid-template-columns:18px minmax(0,1fr) 25px;gap:7px}.project-symbol{width:25px;height:25px}}
 
@@ -1260,6 +1284,13 @@ img{max-width:100%}
 html, body, body * {
     font-family:Inter,"Segoe UI",Arial,sans-serif;
 }
+.project-symbol.postman-symbol img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+filter: grayscale(1) sepia(.35) saturate(1.2)
+        hue-rotate(345deg) brightness(.90);
+}
 </style>
 </head>
 <body>
@@ -1424,7 +1455,27 @@ html, body, body * {
   <div class="category-heading"><span class="category-number" aria-hidden="true"><i class="fa-solid fa-code"></i></span><div><h3>API Quality &amp; Test Automation</h3><p>Automated API verification, reusable test suites and repeatable execution.</p></div></div>
   <div class="category-projects">
     <article class="project-entry"><i class="fa-solid fa-code project-symbol"></i><div class="project-content"><h4>API Testing Framework – Python &amp; Pytest</h4><p>A maintainable API test suite using reusable fixtures, request handling, response assertions and positive and negative scenarios.</p><div class="project-tech">Python · Pytest · Requests · GitHub Actions</div></div></article>
-    <article class="project-entry"><i class="fa-solid fa-plug project-symbol"></i><div class="project-content"><h4>Postman &amp; Newman API Testing</h4><p>Structured REST API collections with environment-based execution, response validation, negative scenarios and repeatable command-line runs.</p><div class="project-tech">Postman · Newman · REST APIs · GitHub Actions</div></div></article>
+<article class="project-entry">
+<span class="project-symbol postman-symbol">
+    <img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg"
+         alt="Postman">
+</span>
+    <div class="project-content">
+<div class="project-title-row">
+    <h4>Postman &amp; Newman API Testing</h4>
+    <a href="https://github.com/wadhwarochak/QA-API-Testing-Postman"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-github-link"
+       aria-label="View Postman API Testing project on GitHub"
+       title="View on GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div>
+        <p>Automated REST API testing with JavaScript assertions, positive and negative scenarios, environment-based execution, and CI/CD integration.</p>
+        <div class="project-tech">Postman · Newman · REST APIs · GitHub Actions</div>
+    </div>
+</article>
   </div>
 </div>
 

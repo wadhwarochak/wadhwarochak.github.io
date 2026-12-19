@@ -142,7 +142,12 @@ h2 i{font-size:15px;color:var(--blue);margin-right:8px}
 .contact-bottom{margin-top:20px;scroll-margin-top:88px;border-radius:var(--r);overflow:hidden;background:linear-gradient(112deg,#0B192C,#15385E 72%,#245789);color:#fff;box-shadow:var(--shadow);position:relative}
 .contact-bottom:before{content:"";position:absolute;width:480px;height:220px;right:-110px;top:-130px;border:1px solid rgba(214,191,130,.25);border-radius:50%;transform:rotate(-16deg)}
 .contact-bottom-inner{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:35px;align-items:center;padding:30px 34px}
-.contact-eyebrow{font-size:9px;letter-spacing:2px;font-weight:800;color:var(--platinum)}
+.contact-eyebrow{
+  font-size:17px !important;
+  letter-spacing:2.2px !important;
+  font-weight:800 !important;
+  color:var(--platinum) !important;
+}
 .contact-copy h2{font-size:23px;line-height:1.25;color:#fff;margin:8px 0 9px;max-width:460px}
 .contact-copy p{font-size:11px;color:#d8e2ec;margin:0;max-width:500px}
 .contact-details{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
@@ -215,7 +220,12 @@ h2 i{font-size:15px;color:var(--blue);margin-right:8px}
 /* Executive editorial refinement */
 :root{--platinum:#C7B27D;--ink:#202B3A;--muted:#718095}
 body{font-family:Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.005em}
-h1,h2,.brand,.case h3,.job h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:-.025em}
+h1,h2,h3,h4,.brand,
+.case h3,.job h3,
+.story b,.contact-copy h2,
+.hero-words b,.footer strong {
+    font-family:Inter,"Segoe UI",Arial,sans-serif !important;
+}
 h1{font-size:36px;font-weight:700;letter-spacing:-1.1px}
 h2{font-size:19px;font-weight:700;letter-spacing:-.35px}
 .sectionhead{padding-bottom:11px;border-bottom:1px solid #e8edf2}
@@ -774,7 +784,7 @@ h2{font-weight:700}
 .contact-bottom-inner{
   grid-template-columns:minmax(0,1.25fr) minmax(205px,.9fr) minmax(190px,.8fr)!important;
   gap:28px!important;
-  align-items:start!important;
+  align-items:stretch!important;
   padding:30px 32px!important;
 }
 .contact-copy h2{font-size:22px!important;max-width:390px!important}
@@ -788,12 +798,16 @@ h2{font-weight:700}
   border-left:1px solid rgba(255,255,255,.15);
   min-height:150px;
 }
-.contact-subhead{
-  color:#D6BF82!important;
-  font-size:8px!important;
-  font-weight:800!important;
-  letter-spacing:1.5px!important;
-  margin-bottom:2px;
+.contact-details > .contact-subhead,
+.contact-focus > .contact-subhead {
+    display: block !important;
+    font-family: Aptos, "Segoe UI", Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+    line-height: 1.4 !important;
+    color: #D6BF82 !important;
+    margin-bottom: 2px !important;
 }
 .contact-details>a,.contact-details>span{font-size:10px!important}
 .contact-details .contact-cta{margin-top:5px!important}
@@ -872,7 +886,14 @@ h2{font-size:clamp(18px,1.8vw,21px);font-weight:720;letter-spacing:-.35px}
 .sectionhead h2:before{background:#F3ECE6;color:var(--brown)}
 .sectionhead:after{background:var(--brown2)}
 .eyebrow{color:var(--brown)!important}
-.hero{background:linear-gradient(112deg,#081629 0%,#123354 64%,#244C70 100%)}
+.hero{
+    background:linear-gradient(
+        112deg,
+        #244C70 0%,
+        #173B5C 45%,
+        #081629 100%
+    );
+}
 .hero-words b{font-family:Aptos,"Segoe UI",Arial,sans-serif!important;font-weight:750;letter-spacing:.4px}
 .roleline{font-size:14px;font-weight:650;color:#40536B}
 .meta{line-height:1.9}
@@ -1209,7 +1230,36 @@ img{max-width:100%}
     gap:8px!important;
   }
 }
+/* Banner headline and subtitle refinement */
+.hero-words b {
+    font-size: 21px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.3px !important;
+    color: #FFFFFF !important;
+}
 
+.hero-words span {
+    display: inline-block;
+    font-size: 11px !important;
+    font-weight: 750 !important;
+    letter-spacing: 1.5px !important;
+    color: #C7B27D !important;
+}
+
+@media (max-width: 650px) {
+    .hero-words b {
+        font-size: 14px !important;
+    }
+
+    .hero-words span {
+        font-size: 8px !important;
+        letter-spacing: 1px !important;
+    }
+}
+/* Consistent typography across the entire portfolio */
+html, body, body * {
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+}
 </style>
 </head>
 <body>
@@ -1395,14 +1445,13 @@ img{max-width:100%}
 <section class="section" id="credentials">
 <div class="sectionhead"><h2><i class="fa-solid fa-graduation-cap"></i> Education &amp; Credentials</h2><span class="eyebrow">Professional development</span></div>
 <div class="education">
-<div class="edu"><div class="eduicon"><i class="fa-solid fa-user-graduate"></i></div><div><b>Bachelor of Technology</b><span>B.Tech</span></div></div>
-<div class="edu"><div class="eduicon"><i class="fa-solid fa-award"></i></div><div><b>Master of Business Administration</b><span>MBA</span></div></div>
+<div class="edu"><div class="eduicon"><i class="fa-solid fa-user-graduate"></i></div><div><b>Bachelor of Technology</b><span>Kurukshetra University, Kurukshetra | 2006-10 | 71%</span></div></div>
+<div class="edu"><div class="eduicon"><i class="fa-solid fa-award"></i></div><div><b>Master of Business Administration</b><span>Maharshi Dayanand University, Rohtak | 2011-13 | 74%</span></div></div>
 </div>
 <div class="certificates">
-<div class="cert"><i class="fa-solid fa-certificate"></i> ISTQB certifications · Two</div>
-<div class="cert"><i class="fa-solid fa-medal"></i> HackerRank SQL Gold Badge</div>
+<div class="cert"><i class="fa-solid fa-certificate"></i> 2 x ISTQB certifications</div>
+<div class="cert"><i class="fa-solid fa-medal"></i> 2 x HackerRank Gold Badge</div>
 <div class="cert"><i class="fa-solid fa-database"></i> SQL Superstar · TrendyTech</div>
-<div class="cert"><i class="fa-solid fa-book"></i> SQL for Data Professionals · CodeBasics</div>
 <div class="cert"><i class="fa-solid fa-code"></i> LeetCode SQL 50 Badge</div>
 </div>
 </section>
@@ -1465,14 +1514,14 @@ img{max-width:100%}
 
 </a>
     </div>
-    <div class="contact-focus">
-      <span class="contact-subhead">AREAS OF EXPERTISE</span>
-      <div><i class="fa-solid fa-database"></i> Data Quality &amp; ETL</div>
-      <div><i class="fa-solid fa-code"></i> API Testing &amp; Automation</div>
-      <div><i class="fa-solid fa-cloud"></i> AWS &amp; Cloud QA</div>
-      <div><i class="fa-solid fa-gears"></i> CI/CD &amp; Quality Engineering</div>
-    </div>
-  </div>
+<div class="contact-focus">
+  <span class="contact-subhead">AREAS OF EXPERTISE</span>
+  <div><i class="fa-solid fa-brain"></i> AI &amp; LLM Evaluation</div>
+  <div><i class="fa-solid fa-database"></i> Data Quality &amp; ETL</div>
+  <div><i class="fa-solid fa-code"></i> API Testing &amp; Automation</div>
+  <div><i class="fa-solid fa-cloud"></i> AWS &amp; Cloud QA</div>
+  <div><i class="fa-solid fa-gears"></i> CI/CD &amp; Quality Engineering</div>
+</div>
 </section>
 <footer class="footer"><span class="footer-separator">·</span><span>Rochak Wadhwa - QUALITY ENGINEERING / DATA QUALITY / AUTOMATION</span></span></footer>
 </main>

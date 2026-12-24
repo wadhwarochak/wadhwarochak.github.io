@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rochak Wadhwa — Quality Engineering professional with 14+ years of experience in enterprise QA, data quality, API automation and cloud testing.">
+<meta name="theme-color" content="#10233F">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rochak Wadhwa | Quality Engineering Portfolio">
+<meta property="og:description" content="Enterprise quality engineering, data quality, API automation and cloud testing.">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow">
+<title>Rochak (Quality Engineer)</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--navy:#10233F;--deep:#0B192C;--blue:#245789;--blue2:#2F6FA5;--platinum:#D6BF82;--brown:#76513F;--brown2:#A77B5D;--sand:#F3ECE6;--ink:#1B2738;--muted:#66758A;--line:#E2E8EF;--paper:#F4F6F9;--white:#fff;--pale:#EEF3F8;--green:#28745E;--shadow:0 10px 30px rgba(11,25,44,.055);--r:14px}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #C7B27D;outline-offset:3px;border-radius:4px}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;min-height:68px;padding:0 25px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:21px;font-weight:800;letter-spacing:-1px;color:var(--navy)}.brand span{color:var(--platinum)}
+.navlinks{display:flex;align-items:center;gap:21px;white-space:nowrap;overflow:auto}
+.navlinks a{font-size:10px;font-weight:800;letter-spacing:.7px;color:#657489;padding:8px 0;border-bottom:2px solid transparent}
+.navlinks a:hover,.navlinks a.active{color:var(--blue);border-color:var(--platinum)}
+.navlinks .contact-link{background:var(--navy);color:white;border:0;border-radius:6px;padding:9px 13px}
+.menu{display:none;background:none;border:0;color:var(--navy);font-size:20px}
+.page{max-width:1180px;margin:26px auto 55px;padding:0 24px}
+.profile,.section,.sidecard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.hero{height:218px;position:relative;overflow:hidden;background:linear-gradient(112deg,var(--deep),#15385E 62%,#245789)}
+.hero:before{content:"";position:absolute;width:760px;height:260px;right:-3%;top:-178px;border:1px solid rgba(255,255,255,.15);border-radius:50%;transform:rotate(-17deg)}
+.hero:after{content:"";position:absolute;width:520px;height:230px;right:-8%;top:122px;border:1px solid rgba(214,191,130,.35);border-radius:50%;transform:rotate(-17deg)}
+.hero-grid{position:absolute;inset:0;opacity:.10;background-image:linear-gradient(rgba(255,255,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.22) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,transparent,black)}
+.hero-words{position:absolute;right:44px;bottom:25px;text-align:right;color:#fff}
+.hero-words b{display:block;font-size:12px;letter-spacing:2.2px;text-transform:uppercase}
+.hero-words span{font-size:10px;letter-spacing:1.4px;color:#dce6f0}
+.profilebody{padding:0 34px 27px;position:relative}
+.avatar{width:142px;height:142px;margin-top:-72px;border:6px solid #fff;border-radius:50%;background:linear-gradient(145deg,#e4ebf2,#9fb2c8);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 5px 18px #07182a24;color:var(--navy);font-size:40px;font-weight:800}
+.avatar img{display:none;width:100%;height:100%;object-fit:cover}
+.profileline{display:flex;justify-content:space-between;align-items:flex-start;gap:25px;margin-top:9px}
+h1{margin:0 0 7px;color:#13253c;font-size:32px;line-height:1.2;letter-spacing:-1.2px}
+.roleline{font-size:14px;font-weight:650;color:#40536b;margin-bottom:8px}
+.meta{font-size:11px;color:var(--muted)}.meta i{color:var(--blue);margin-right:5px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:5px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid var(--navy);border-radius:6px;color:var(--navy);font-size:10px;font-weight:800;transition:.2s}
+.btn.primary{background:var(--navy);color:white}.btn:hover{transform:translateY(-2px);box-shadow:0 5px 14px #10233f20}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
+.pill{font-size:9px;font-weight:800;color:#345474;background:#f0f4f8;border:1px solid #dfe7ef;border-radius:30px;padding:5px 9px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:20px;margin-top:20px;align-items:start}
+.maincol,.sidebar{display:grid;gap:17px}
+.section{padding:24px 27px;scroll-margin-top:86px}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+h2{margin:0;color:var(--navy);font-size:17px;letter-spacing:-.4px}
+h2 i{font-size:15px;color:var(--blue);margin-right:8px}
+.eyebrow{font-size:8px;font-weight:800;letter-spacing:1.5px;color:#8A98A8;text-transform:uppercase}
+.intro{font-size:12px;color:#4D5D70;margin:0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.metric{padding:13px 12px;border:1px solid #e3eaf1;border-radius:9px;background:linear-gradient(145deg,#fff,#f5f8fb)}
+.metric i{color:var(--blue);font-size:14px;margin-bottom:8px}
+.metric b{display:block;font-size:12px;color:var(--navy);line-height:1.3}
+.metric span{display:block;font-size:9px;color:var(--muted);margin-top:3px}
+.career{display:grid;grid-template-columns:1fr 1.5fr;gap:17px;align-items:start}
+.career-note{border-left:3px solid var(--platinum);padding:2px 0 2px 13px;font-size:11px;color:#59697c}
+.timeline{border-left:2px solid #dce5ee;margin-left:6px;padding-left:22px}
+.job{position:relative;padding:0 0 19px}.job:last-child{padding-bottom:0}
+.job:before{content:"";position:absolute;left:-29px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--blue);border:3px solid #eaf1f7}
+.job h3{margin:0;font-size:12px;color:#203650}.company{font-size:11px;color:var(--blue);font-weight:800}
+.dates{font-size:9px;color:#8491a0;margin:2px 0 6px}
+.job p,.job ul{font-size:10px;color:#59697c;margin:0}.job ul{padding-left:15px;margin-top:5px}.job li{margin:3px 0}
+/* Compact LinkedIn-inspired role progression within each employer */
+.job.promoted{padding-bottom:15px}
+.job .org-head{margin-bottom:3px}
+.job .org-name{font-size:11px;color:var(--blue);font-weight:850}
+/* Short, balanced career-progress connector: line joins the role markers only */
+.role-track{position:relative;margin:9px 0 11px 4px;padding:0 0 0 23px;border:0;display:grid;gap:9px}
+.role-track:before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:1.5px;background:linear-gradient(to bottom,#9a7057 0%,#c9b19f 50%,#9a7057 100%);border-radius:2px}
+.role-step{position:relative;display:flex;flex-direction:column;gap:2px;font-size:10px;line-height:1.35;color:var(--brown);font-weight:700;min-height:24px;justify-content:center}
+.role-step:before{content:"";position:absolute;left:-23px;top:7px;width:9px;height:9px;box-sizing:border-box;border-radius:50%;background:#fff;border:2px solid var(--brown2);z-index:1}
+.role-step.current:before{background:var(--brown2);border:2px solid #fff;box-shadow:0 0 0 1.5px var(--brown2)}
+.role-step strong{font-size:10px;font-weight:800;color:var(--navy)}
+.role-step.current strong{color:var(--brown)}
+.role-dates{font-size:8px;letter-spacing:.15px;color:var(--muted);font-weight:500}
+@media(max-width:650px){.role-track{gap:8px;margin-top:8px;margin-bottom:10px}}
+/* Consistent warm-brown accents across all portfolio sections */
+.section-kicker,.eyebrow,.section-label{color:var(--brown)}
+.section-title span,.accent,.brand span{color:var(--brown2)}
+.compicon,.skill-tag,.project-tag,.credential-badge{border-color:rgba(118,81,63,.22)}
+.compicon{background:var(--sand);color:var(--brown)}
+.project-card,.credential-card,.story,.comp,.skill-group{border-color:rgba(118,81,63,.18)}
+.project-tag,.skill-tag{background:var(--sand);color:var(--brown)}
+.story b,.comp h3,.project-card h3{color:var(--brown)}
+.section-rule{background:linear-gradient(90deg,var(--brown2),rgba(167,123,93,0))}
+.contact-section .contact-label,.contact-section .contact-accent{color:#D8B99F}
+
+.competencies{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.comp{border:1px solid var(--line);border-radius:9px;padding:12px;display:flex;gap:10px;align-items:flex-start}
+.compicon{width:30px;height:30px;display:grid;place-items:center;border-radius:8px;background:#edf3f8;color:var(--blue);flex:none}
+.comp b{display:block;font-size:10px;color:#273d56}.comp span{display:block;font-size:9px;color:var(--muted);line-height:1.5;margin-top:2px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.skillgroup{border:1px solid var(--line);border-radius:9px;padding:12px}
+.skillgroup h3{font-size:10px;margin:0 0 8px;color:#2c425d}.skillgroup h3 i{color:var(--blue);width:17px}
+.skilltags{display:flex;flex-wrap:wrap;gap:5px}
+.skilltag{font-size:9px;font-weight:650;color:#506176;background:#f7f9fb;border:1px solid #e7edf3;border-radius:5px;padding:4px 7px}
+.featured{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+.case{border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;min-height:198px;background:linear-gradient(150deg,#fff,#fbfcfd);transition:.2s}
+.case:hover{transform:translateY(-2px);box-shadow:0 8px 18px #10233f10;border-color:#cbd8e5}
+.casehead{display:flex;justify-content:space-between;gap:8px}
+.caseicon{width:32px;height:32px;border-radius:8px;background:#edf3f8;color:var(--blue);display:grid;place-items:center;flex:none}
+.case small{font-size:8px;color:#8794a3;letter-spacing:1px;text-transform:uppercase;font-weight:800}
+.case h3{font-size:12px;color:#203650;margin:5px 0}
+.case p{font-size:10px;color:#59697c;margin:0 0 9px}
+.case .stack{font-size:9px;font-weight:750;color:#426386;margin-top:auto}
+.case a{font-size:9px;font-weight:800;color:var(--blue);margin-top:10px}
+.case a:hover{text-decoration:underline}
+.arch{border:1px solid #e3eaf1;background:#f8fafc;border-radius:9px;padding:13px;margin-top:13px}
+.arch h3{font-size:10px;color:#344c67;margin:0 0 10px}
+.flow{display:flex;justify-content:center;align-items:center;gap:5px;flex-wrap:wrap}
+.flow span{padding:7px 8px;border:1px solid #dbe5ef;background:#edf3f8;color:#345474;border-radius:5px;font-size:8px;font-weight:800}
+.flow i{font-size:8px;color:#8796a7}
+.supporting{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.support{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:8px;padding:10px}
+.support i{color:var(--blue);font-size:13px;width:17px;text-align:center}
+.support b{display:block;font-size:9px;color:#314760}.support span{display:block;font-size:8px;color:var(--muted)}
+.education{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.edu{display:flex;gap:9px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:10px}
+.eduicon{width:30px;height:30px;border-radius:7px;background:#edf3f8;color:var(--blue);display:grid;place-items:center}
+.edu b{font-size:9px;display:block;color:#314760}.edu span{font-size:8px;color:var(--muted)}
+.certificates{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-top:12px}
+.cert{font-size:9px;color:#59697c;border:1px solid var(--line);border-radius:7px;padding:8px;display:flex;gap:7px;align-items:center}
+.cert i{color:#ad9250}
+.sidecard{padding:18px}
+.sidecard h3{margin:0 0 12px;font-size:13px;color:var(--navy)}
+.contactrow{display:flex;gap:9px;margin:11px 0;font-size:10px;color:#5a697b;overflow-wrap:anywhere}
+.contactrow i{width:15px;color:var(--blue);margin-top:3px}
+.contactrow a:hover{color:var(--blue);text-decoration:underline}
+.focuslist{display:grid;gap:9px}.focuslist div{display:flex;gap:8px;font-size:9px;color:#58687a}.focuslist i{color:var(--green);margin-top:3px}
+.side-note{font-size:9px;color:#8793a2;margin:10px 0 0}
+.social{display:flex;gap:7px;margin-top:13px}.social a{width:29px;height:29px;border:1px solid var(--line);border-radius:7px;display:grid;place-items:center;color:#47617c}.social a:hover{background:var(--navy);color:white}
+
+.contact-bottom{margin-top:20px;scroll-margin-top:88px;border-radius:var(--r);overflow:hidden;background:linear-gradient(112deg,#0B192C,#15385E 72%,#245789);color:#fff;box-shadow:var(--shadow);position:relative}
+.contact-bottom:before{content:"";position:absolute;width:480px;height:220px;right:-110px;top:-130px;border:1px solid rgba(214,191,130,.25);border-radius:50%;transform:rotate(-16deg)}
+.contact-bottom-inner{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:35px;align-items:center;padding:30px 34px}
+.contact-eyebrow{
+  font-size:17px !important;
+  letter-spacing:2.2px !important;
+  font-weight:800 !important;
+  color:var(--platinum) !important;
+}
+.contact-copy h2{font-size:23px;line-height:1.25;color:#fff;margin:8px 0 9px;max-width:460px}
+.contact-copy p{font-size:11px;color:#d8e2ec;margin:0;max-width:500px}
+.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.contact-details>a,.contact-details>span{display:flex;align-items:center;gap:9px;color:#e7edf4;font-size:10px;overflow-wrap:anywhere}
+.contact-details i{color:var(--platinum);width:15px;text-align:center}
+.contact-details a:hover{text-decoration:underline;color:#fff}
+/* WhatsApp CTA - enhanced visibility */
+.contact-details .contact-cta{
+    grid-column:1/-1;
+    justify-self:start;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    background:#E8D49A;
+    color:#10233F;
+
+    padding:11px 19px;
+    min-height:46px;
+
+    border:1px solid #F1DFAE;
+    border-radius:8px;
+
+    font-size:13px;
+    font-weight:850;
+    line-height:1.25;
+
+    text-decoration:none;
+    box-shadow:0 3px 8px rgba(0,0,0,0.16);
+}
+
+/* WhatsApp icon */
+.contact-details .contact-cta i{
+    color:#10233F;
+    width:auto;
+    font-size:21px;
+    line-height:1;
+}
+
+/* Hover effect */
+.contact-details .contact-cta:hover{
+    background:#F2E3B8;
+    color:#081A30;
+    text-decoration:none;
+    transform:translateY(-1px);
+    box-shadow:0 5px 12px rgba(0,0,0,0.2);
+}
+
+.footer{text-align:center;color:#8995a4;font-size:9px;padding:25px 10px}
+.topbtn{position:fixed;right:20px;bottom:20px;width:38px;height:38px;border:0;border-radius:50%;background:var(--navy);color:white;display:none;z-index:20;box-shadow:0 5px 15px #10233f30;cursor:pointer}.topbtn.show{display:block}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.sidebar{grid-template-columns:repeat(2,1fr)}.profileline{display:block}.actions{margin-top:14px}.career{grid-template-columns:1fr}}
+
+@media(max-width:650px){
+ .contact-bottom-inner{grid-template-columns:1fr;padding:24px 19px;gap:20px}
+ .contact-copy h2{font-size:21px}
+ .contact-details{grid-template-columns:1fr}
+ .contact-details .contact-cta{grid-column:auto}
+}
+
+@media(max-width:650px){
+ .nav{min-height:60px;padding:0 15px}.menu{display:block}.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:white;padding:10px 18px 16px;box-shadow:0 12px 20px #10233f12;flex-direction:column;align-items:stretch;gap:2px}.navlinks.open{display:flex}.navlinks a{padding:10px 3px}.navlinks .contact-link{text-align:center;margin-top:5px}
+ .page{padding:0 11px;margin-top:13px}.hero{height:150px}.hero-words{right:16px;bottom:15px}.hero-words b{font-size:9px}.hero-words span{font-size:8px}
+ .profilebody{padding:0 17px 20px}.avatar{width:112px;height:112px;margin-top:-57px;font-size:32px}h1{font-size:26px}.roleline{font-size:12px}
+ .section{padding:19px 16px}.metrics{grid-template-columns:repeat(2,1fr)}.competencies,.skills,.featured,.supporting,.education,.certificates{grid-template-columns:1fr}.sidebar{grid-template-columns:1fr}
+}
+@media print{body{background:#fff}.topbar,.actions,.topbtn{display:none!important}.page{margin:0;padding:0;max-width:100%}.profile,.section,.sidecard{box-shadow:none;break-inside:avoid}.grid{grid-template-columns:2fr 1fr;gap:10px}.maincol,.sidebar{gap:9px}.section{padding:13px}.hero{height:125px}}
+
+/* Executive editorial refinement */
+:root{--platinum:#C7B27D;--ink:#202B3A;--muted:#718095}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.005em}
+h1,h2,h3,h4,.brand,
+.case h3,.job h3,
+.story b,.contact-copy h2,
+.hero-words b,.footer strong {
+    font-family:Inter,"Segoe UI",Arial,sans-serif !important;
+}
+h1{font-size:36px;font-weight:700;letter-spacing:-1.1px}
+h2{font-size:19px;font-weight:700;letter-spacing:-.35px}
+.sectionhead{padding-bottom:11px;border-bottom:1px solid #e8edf2}
+.sectionhead h2 i,.compicon,.caseicon,.eduicon,.support>i,.cert i,.contact-details i,.focuslist i{color:#42566f!important}
+.hero{background:linear-gradient(105deg,#091729 0%,#102b49 60%,#1c456b 100%)}
+.hero:before,.hero:after,.hero-grid{display:none}
+.hero-words b{font-family:Georgia,"Times New Roman",serif;font-size:15px;letter-spacing:.6px;text-transform:none}
+.metric,.case,.comp,.skillgroup,.support,.edu{border-radius:5px;box-shadow:none}
+.case{min-height:0;padding:17px;border-top:2px solid #c7b27d}
+.case h3{font-size:15px;line-height:1.35}
+.case p{font-size:10px;line-height:1.65}
+.case-detail{margin:7px 0 9px;padding-top:8px;border-top:1px solid #e8edf2;display:grid;gap:5px}
+.case-detail div{font-size:9px;color:#5b6878;line-height:1.55}
+.case-detail b{color:#30445c;font-size:9px;letter-spacing:.25px;text-transform:uppercase;margin-right:4px}
+.case .stack{font-size:8px;line-height:1.6}
+.case .repo-note{font-size:8px;color:#8994a2;margin-top:9px;font-weight:700}
+.career-story{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:17px}
+.story{padding:12px;border:1px solid #e5eaf0;border-radius:5px;background:#fbfcfd}
+.story b{display:block;font-family:Georgia,serif;color:#263d57;font-size:13px;margin-bottom:4px}
+.story span{display:block;color:#657488;font-size:9px;line-height:1.55}
+.side-note{font-size:9px;color:#8994a2;line-height:1.55;margin:13px 0 0}
+.contact-bottom{background:linear-gradient(110deg,#091729,#102b49);border-radius:10px;margin-top:20px;color:#fff;overflow:hidden}
+.contact-bottom-inner{max-width:1180px;margin:auto;padding:34px 38px;display:grid;grid-template-columns:1.25fr 1fr;gap:35px;align-items:center}
+.contact-eyebrow{font-size:9px;letter-spacing:2px;color:#c7b27d;font-weight:800}
+.contact-copy h2{font-family:Georgia,serif;color:#fff;font-size:27px;line-height:1.2;margin:10px 0}
+.contact-copy p{font-size:11px;color:#d1dbe6;max-width:540px;margin:0}
+.contact-details{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-details a,.contact-details>span{display:flex;gap:9px;align-items:center;color:#e3eaf1;font-size:10px;overflow-wrap:anywhere}
+.contact-details i{color:#c7b27d!important;width:14px}
+.contact-details .contact-cta{grid-column:1/-1;display:inline-flex;width:max-content;background:#c7b27d;color:#10233f;padding:10px 14px;border-radius:3px;font-weight:800;margin-top:4px}
+.contact-details .contact-cta i{color:#10233f!important}
+.footer{margin-top:0;padding:18px 10px 25px;background:#071321;color:#aeb9c6;font-size:9px;letter-spacing:.6px;text-transform:uppercase}
+.footer strong{color:#fff;font-family:Georgia,serif;font-size:12px;letter-spacing:.4px}
+@media(max-width:650px){h1{font-size:29px}.career-story{grid-template-columns:1fr}.contact-bottom-inner{grid-template-columns:1fr;padding:25px 19px}.contact-copy h2{font-size:23px}.contact-details{grid-template-columns:1fr}.contact-details .contact-cta{grid-column:auto}}
+
+/* Refined navy outlines for oval chips and pill-shaped labels */
+.skill-tag,.project-tag,.role-tag,.promotion-count,.credential-badge,
+.badge,.pill,.tag,.chip,.nav-pill{
+  border:1.25px solid #183B63;
+  box-shadow:0 1px 0 rgba(16,35,63,.04);
+}
+ 
+/* Uniform employer-first experience layout */
+.timeline .job{padding-top:16px;padding-bottom:16px}
+.timeline .job .org-head{display:flex;align-items:center;margin:0 0 7px}
+.timeline .job .org-name{font-size:13px;font-weight:850;letter-spacing:.1px;color:var(--blue)}
+.timeline .job .role-track{margin-top:0;margin-bottom:9px}
+.timeline .job .role-step strong{font-size:11px}
+.timeline .job .role-dates{font-size:9px}
+
+/* Stronger section architecture: clear separation, confident outlines and warm accent */
+:root{
+  --section-border:#A9BDD2;
+  --section-border-strong:#294F78;
+  --section-shadow:0 12px 30px rgba(16,35,63,.075),0 2px 7px rgba(16,35,63,.035);
+}
+.page{margin-top:28px;margin-bottom:60px}
+.grid{margin-top:24px;gap:24px}
+.maincol,.sidebar{gap:24px}
+.profile,.section,.sidecard{
+  border:1.5px solid var(--section-border);
+  border-radius:18px;
+  box-shadow:var(--section-shadow);
+}
+.section{
+  position:relative;
+  padding:27px 29px 29px;
+  background:linear-gradient(180deg,#fff 0%,#fff 78%,#FCFDFE 100%);
+}
+.section:before{
+  content:"";
+  position:absolute;
+  left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--navy) 0%,var(--blue) 68%,var(--brown2) 100%);
+}
+.sectionhead{
+  padding-bottom:14px;
+  margin-bottom:20px;
+  border-bottom:1px solid #D5E0EA;
+  position:relative;
+}
+.sectionhead:after{
+  content:"";
+  position:absolute;
+  left:0;bottom:-1px;width:58px;height:2px;
+  background:var(--brown2);
+  border-radius:2px;
+}
+.sectionhead h2{letter-spacing:-.25px}
+.metric,.comp,.skillgroup,.story,.case,.credential-card{
+  border-color:#C8D6E4;
+  box-shadow:0 2px 7px rgba(16,35,63,.035);
+}
+.metric{border-width:1.25px;background:linear-gradient(145deg,#fff,#F4F7FA)}
+@media(max-width:650px){
+  .page{margin-top:15px;margin-bottom:34px;padding:0 13px}
+  .grid{margin-top:18px;gap:20px}
+  .maincol,.sidebar{gap:20px}
+  .profile,.section,.sidecard{border-radius:16px}
+  .section{padding:22px 19px 23px}
+  .sectionhead{padding-bottom:12px;margin-bottom:17px}
+}
+
+
+/* Career experience redesign: employer cards, no hanging rails or floating dots */
+.timeline{
+  border:0!important;
+  margin:0!important;
+  padding:0!important;
+  display:grid;
+  gap:15px;
+}
+.timeline .job,
+.timeline .job.promoted{
+  position:relative;
+  margin:0;
+  padding:16px 17px 17px!important;
+  border:1px solid #D7E1EB;
+  border-radius:12px;
+  background:linear-gradient(145deg,#FFFFFF 0%,#FBFCFE 100%);
+  box-shadow:0 3px 10px rgba(16,35,63,.035);
+}
+.timeline .job:before{display:none!important;content:none!important}
+.timeline .job:last-child{padding-bottom:17px!important}
+.timeline .job .org-head{
+  display:flex;
+  align-items:center;
+  margin:0 0 12px;
+  padding:0 0 10px;
+  border-bottom:1px solid #E2E8EF;
+}
+.timeline .job .org-name{
+  display:block;
+  color:var(--navy);
+  font-size:14px;
+  font-weight:850;
+  letter-spacing:-.2px;
+}
+.timeline .job .role-track{
+  display:grid;
+  gap:0;
+  margin:0 0 12px!important;
+  padding:0!important;
+  border:0!important;
+}
+.timeline .job .role-track:before{display:none!important;content:none!important}
+.timeline .job .role-step{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:2px;
+  min-height:0;
+  padding:8px 10px 9px 13px;
+  margin:0;
+  border:0;
+  border-left:3px solid #D7E1EB;
+  border-radius:0 7px 7px 0;
+  background:transparent;
+}
+.timeline .job .role-step + .role-step{
+  border-top:1px solid #E8EDF2;
+}
+.timeline .job .role-step:before{display:none!important;content:none!important}
+.timeline .job .role-step.current{
+  border-left-color:var(--brown2);
+  background:linear-gradient(90deg,#F7F0EB 0%,rgba(247,240,235,0) 78%);
+}
+.timeline .job .role-step strong{
+  display:block;
+  color:#203650;
+  font-size:11px;
+  font-weight:800;
+  line-height:1.4;
+}
+.timeline .job .role-step.current strong{color:var(--brown)}
+.timeline .job .role-dates{
+  display:block;
+  color:#748399;
+  font-size:9px;
+  font-weight:550;
+  letter-spacing:.1px;
+}
+.timeline .job .dates{display:none}
+.timeline .job p,.timeline .job ul{
+  font-size:10px;
+  line-height:1.65;
+  color:#5B6B7F;
+}
+.timeline .job ul{margin-top:6px}
+@media(max-width:650px){
+  .timeline{gap:13px}
+  .timeline .job,.timeline .job.promoted{padding:14px 14px 15px!important;border-radius:11px}
+  .timeline .job .org-head{margin-bottom:9px;padding-bottom:9px}
+  .timeline .job .org-name{font-size:13px}
+  .timeline .job .role-step{padding:8px 9px 8px 11px}
+  .timeline .job .role-step strong{font-size:11px}
+}
+
+
+/* =========================================================
+   Executive portfolio polish – cohesive across all sections
+   ========================================================= */
+:root{
+  --navy:#10233F;
+  --deep:#091729;
+  --blue:#245789;
+  --blue2:#376B9B;
+  --brown:#76513F;
+  --brown2:#A77B5D;
+  --platinum:#C7B27D;
+  --paper:#F1F4F7;
+  --line:#D8E1EA;
+  --section-border:#B9C9D8;
+  --shadow:0 12px 30px rgba(16,35,63,.065),0 2px 7px rgba(16,35,63,.035);
+}
+body{
+  background:linear-gradient(180deg,#F4F6F8 0%,#EEF2F6 100%);
+  font-family:Inter,"Segoe UI",Arial,sans-serif;
+  color:#26364A;
+}
+h1,h2,.brand,.case h3,.job h3{
+  font-family:Georgia,"Times New Roman",serif;
+}
+h1{font-size:clamp(30px,3.1vw,39px);line-height:1.12;letter-spacing:-1.1px}
+h2{font-size:clamp(18px,2vw,21px);letter-spacing:-.3px}
+.page{max-width:1180px;margin:30px auto 56px;padding:0 24px}
+.profile,.section,.sidecard{
+  border:1px solid var(--section-border);
+  border-radius:17px;
+  box-shadow:var(--shadow);
+  background:#fff;
+}
+.profile{overflow:hidden}
+.hero{
+  height:224px;
+  background:linear-gradient(112deg,#081629 0%,#123354 62%,#245789 100%);
+}
+.hero:before,.hero:after,.hero-grid{display:none}
+.hero-words{right:38px;bottom:28px}
+.hero-words b{font-family:Georgia,serif;font-size:17px;letter-spacing:.25px;text-transform:none}
+.hero-words span{font-size:9px;letter-spacing:1.5px}
+.profilebody{padding:0 36px 30px}
+.avatar{
+  width:136px;height:136px;margin-top:-68px;
+  border:5px solid #fff;
+  outline:1px solid #B8C8D8;
+  box-shadow:0 8px 24px rgba(11,25,44,.14);
+}
+.profileline{align-items:center;gap:28px;margin-top:13px}
+.roleline{font-size:14px;line-height:1.65;color:#40536B}
+.meta{font-size:11px;line-height:1.8}
+.actions{gap:9px}
+.btn{
+  min-height:40px;padding:10px 14px;border:1.25px solid #183B63;
+  border-radius:7px;font-size:10px;letter-spacing:.1px;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn.primary{background:linear-gradient(135deg,#10233F,#1C4268);border-color:#10233F}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 17px rgba(16,35,63,.15)}
+.pills{gap:8px;margin-top:19px}
+.pill{
+  padding:6px 11px;border:1.25px solid #294F78;border-radius:30px;
+  background:#F3F6F9;color:#294F78;font-size:9px;font-weight:750;
+}
+.grid{margin-top:24px;gap:24px}
+.maincol,.sidebar{gap:24px}
+.section{
+  position:relative;padding:27px 29px 29px;scroll-margin-top:88px;
+  overflow:hidden;
+}
+.section:before{
+  content:"";position:absolute;left:0;right:0;top:0;height:4px;
+  background:linear-gradient(90deg,var(--navy),var(--blue) 70%,var(--brown2));
+}
+.maincol{counter-reset:portfolio-section}
+.maincol>.section{counter-increment:portfolio-section}
+.sectionhead{
+  display:flex;align-items:center;gap:14px;
+  padding:0 0 15px;margin:0 0 21px;
+  border-bottom:1px solid #D9E2EB;
+  position:relative;
+}
+.sectionhead:after{
+  content:"";position:absolute;left:0;bottom:-1px;width:58px;height:2px;
+  background:var(--brown2);border-radius:2px;
+}
+.sectionhead h2{display:flex;align-items:center;gap:8px}
+.sectionhead h2:before{
+  content:counter(portfolio-section,decimal-leading-zero);
+  display:inline-grid;place-items:center;
+  width:27px;height:24px;border-radius:5px;
+  background:#F2EAE4;color:var(--brown);
+  font:800 9px Inter,Arial,sans-serif;letter-spacing:.4px;
+}
+.sectionhead h2 i{font-size:13px;color:#405A76!important;margin:0}
+.eyebrow{margin-left:auto;color:var(--brown)!important;font-size:8px;letter-spacing:1.5px}
+.metric,.comp,.skillgroup,.story,.case,.support,.edu,.cert{
+  border:1px solid #D5E0EA;border-radius:9px;
+  box-shadow:0 2px 7px rgba(16,35,63,.035);
+}
+.metric{padding:15px 14px;background:linear-gradient(145deg,#fff,#F5F8FB)}
+.metric i{color:var(--blue);font-size:15px}
+.metric b{font-size:12px}
+.metric span{font-size:9px;line-height:1.5}
+.intro{font-size:12px;line-height:1.9;color:#53657B}
+.comp{padding:13px;background:linear-gradient(145deg,#fff,#FBFCFD)}
+.compicon{width:32px;height:32px;border-radius:8px;background:#F2EAE4;color:var(--brown)!important}
+.comp b{font-size:10px}
+.comp span{font-size:9px;line-height:1.6}
+.skillgroup{padding:13px;background:#fff}
+.skillgroup h3{font-size:10px;color:#29415D}
+.skilltag{
+  padding:5px 8px;border:1px solid #B9C9D8;border-radius:5px;
+  background:#F6F8FA;color:#36516F;font-size:8px;
+}
+.case{
+  border-radius:10px;border:1px solid #CFDCE8;
+  border-top:3px solid var(--brown2);
+  padding:16px;background:linear-gradient(150deg,#fff,#FAFBFC);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.case:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(16,35,63,.09);border-color:#A9BDD2}
+.case small{color:var(--brown);letter-spacing:1.1px}
+.caseicon{background:#F2EAE4;color:var(--brown)!important}
+.case h3{font-size:15px;line-height:1.4}
+.case-detail{border-color:#E2E8EF}
+.stack-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.stack-chips span{
+  display:inline-flex;padding:4px 7px;border:1px solid #C4D1DE;
+  border-radius:5px;background:#F4F7FA;color:#38536F;
+  font-size:8px;font-weight:700;
+}
+.repo-note{display:inline-block;margin-top:9px;color:#8994A2;font-size:8px}
+.support{padding:12px;background:#fff;align-items:flex-start}
+.support i{margin-top:2px}
+.support b{font-size:9px}
+.support span{font-size:8px;line-height:1.45}
+.result-chip{
+  display:inline-block;margin-top:5px;padding:3px 6px;border-radius:4px;
+  background:#EEF4F1;color:#28634F;font-size:8px;font-style:normal;font-weight:800;
+}
+.edu,.cert{background:#fff}
+.eduicon{background:#F2EAE4;color:var(--brown)}
+.cert{padding:9px;border-radius:7px}
+.cert i{color:var(--brown2)}
+.sidecard{padding:19px;border-radius:12px}
+.sidecard h3{font-family:Georgia,serif;font-size:14px;padding-bottom:10px;border-bottom:1px solid #E1E7ED}
+.focuslist{gap:11px}
+.focuslist div{font-size:9px;line-height:1.55}
+.focuslist i{color:var(--brown2)!important}
+.contact-bottom{margin-top:24px;border:1px solid #294F78;border-radius:14px;box-shadow:var(--shadow)}
+.contact-bottom-inner{padding:37px 40px}
+.contact-eyebrow{color:var(--platinum)}
+.contact-copy h2{font-family:Georgia,serif}
+.contact-details .contact-cta{border-radius:6px;transition:transform .2s ease,box-shadow .2s ease}
+.contact-details .contact-cta:hover{transform:translateY(-2px);box-shadow:0 7px 16px rgba(0,0,0,.18)}
+.footer{padding:22px 10px 28px}
+.topbtn{width:42px;height:42px;transition:transform .2s ease,box-shadow .2s ease}
+.topbtn:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(16,35,63,.25)}
+/* Employer-specific technology chips and contribution focus */
+.employer-tags{display:flex;flex-wrap:wrap;gap:5px;margin:-3px 0 9px}
+.employer-tags span{
+  padding:3px 7px;border:1px solid #C7D3DF;border-radius:4px;
+  background:#F5F7F9;color:#52677F;font-size:8px;font-weight:700;
+}
+.contribution-line{
+  margin-top:10px;padding:8px 10px;border-left:2px solid var(--brown2);
+  background:#F8F4F1;border-radius:0 6px 6px 0;
+  display:grid;gap:2px;
+}
+.contribution-line b{font-size:8px;letter-spacing:.7px;text-transform:uppercase;color:var(--brown)}
+.contribution-line span{font-size:8px;line-height:1.5;color:#637286}
+.story{padding:13px;background:linear-gradient(145deg,#fff,#FAFBFC)}
+.story b{color:var(--brown)!important}
+.career-note{line-height:1.8;padding:4px 0 4px 14px}
+@media(max-width:900px){
+  .grid{grid-template-columns:1fr}
+  .sidebar{grid-template-columns:repeat(2,1fr)}
+  .profileline{display:block}
+  .actions{margin-top:14px}
+  .career{grid-template-columns:1fr}
+}
+@media(max-width:650px){
+  .page{padding:0 12px;margin:14px auto 34px}
+  .hero{height:154px}
+  .hero-words{right:15px;bottom:14px;max-width:75%}
+  .hero-words b{font-size:12px}
+  .hero-words span{font-size:7px;letter-spacing:1px}
+  .profilebody{padding:0 17px 21px}
+  .avatar{width:108px;height:108px;margin-top:-54px}
+  h1{font-size:28px}
+  .roleline{font-size:12px}
+  .actions{display:flex;gap:7px}
+  .btn{padding:9px 10px;font-size:9px}
+  .grid{margin-top:18px;gap:19px}
+  .maincol,.sidebar{gap:19px}
+  .section{padding:22px 18px 23px;border-radius:14px}
+  .sectionhead{align-items:flex-start;gap:8px;margin-bottom:17px;padding-bottom:12px}
+  .sectionhead h2{font-size:17px;line-height:1.35}
+  .sectionhead h2:before{width:24px;height:22px;flex:none}
+  .eyebrow{font-size:7px;letter-spacing:1px;text-align:right}
+  .metrics{grid-template-columns:repeat(2,1fr);gap:8px}
+  .competencies,.skills,.featured,.supporting,.education,.certificates{grid-template-columns:1fr}
+  .career-story{grid-template-columns:1fr}
+  .contact-bottom-inner{grid-template-columns:1fr;padding:25px 19px;gap:20px}
+  .contact-details{grid-template-columns:1fr}
+  .contact-details .contact-cta{grid-column:auto}
+  .sidebar{grid-template-columns:1fr}
+  .employer-tags{gap:4px}
+  .employer-tags span{font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+@media print{
+  .sectionhead h2:before{display:none}
+  .section:before{display:none}
+  .profile,.section,.sidecard,.case,.support{box-shadow:none}
+}
+
+
+/* LinkedIn-inspired typography: clean, readable sans-serif throughout */
+body,
+button,
+input,
+textarea,
+select,
+.navlinks a,
+.roleline,
+.meta,
+.section,
+.sidecard,
+.job,
+.case,
+.comp,
+.skillgroup,
+.contact-bottom,
+.footer {
+  font-family:Aptos,"Aptos Display","Segoe UI",Arial,sans-serif!important;
+}
+h1,h2,h3,.brand,.case h3,.job h3,.story b,.contact-copy h2,.footer strong,
+.sidecard h3 {
+  font-family:Aptos,"Aptos Display","Segoe UI",Arial,sans-serif!important;
+  letter-spacing:-.025em;
+}
+h1{font-weight:750;letter-spacing:-.8px}
+h2{font-weight:700}
+.job .org-name{
+  display:block;
+  margin-bottom:2px;
+  font-size:13px!important;
+  font-weight:700!important;
+  color:#245789!important;
+}
+.timeline .job .org-head{
+  display:block!important;
+  margin:0 0 7px!important;
+  padding:0 0 7px!important;
+  border-bottom:1px solid #DCE4EC!important;
+}
+.timeline .job .role-track{
+  margin:0 0 10px!important;
+}
+.timeline .job .role-step{
+  padding:6px 10px 7px 12px!important;
+}
+.timeline .job .role-step strong{
+  font-size:11px!important;
+  font-weight:650!important;
+  color:#283B50!important;
+}
+.timeline .job .role-step.current strong{color:#76513F!important}
+.timeline .job .role-dates{
+  font-size:9px!important;
+  color:#788698!important;
+}
+.employer-tags{margin:2px 0 8px!important}
+.employer-tags span{
+  font-family:Aptos,"Segoe UI",Arial,sans-serif!important;
+}
+
+
+/* Career experience: use the full section width instead of leaving a blank left column */
+#experience .career{
+  display:block!important;
+}
+#experience .career-note{
+  max-width:none!important;
+  margin:0 0 16px!important;
+  padding:8px 13px!important;
+  border-left:3px solid var(--brown2)!important;
+  background:linear-gradient(90deg,#F8F4F1 0%,#FFFFFF 78%)!important;
+  border-radius:0 6px 6px 0!important;
+  line-height:1.6!important;
+}
+#experience .timeline{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0 0 0 22px!important;
+  border-left:2px solid #D9E2EC!important;
+}
+#experience .timeline .job{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  height:auto!important;
+  margin:0 0 17px!important;
+  padding:0 0 17px!important;
+  border-bottom:1px solid #E6EBF0!important;
+}
+#experience .timeline .job:last-child{
+  margin-bottom:0!important;
+  padding-bottom:0!important;
+  border-bottom:0!important;
+}
+#experience .timeline .job:before{
+  left:-29px!important;
+}
+#experience .career-story{
+  margin-top:16px!important;
+}
+
+
+/* Three-category project index with compact alphabetical project listings */
+.project-category{border:1px solid #DCE4EC;border-radius:10px;overflow:hidden;margin:0 0 15px;background:#fff}
+.category-heading{display:flex;align-items:center;gap:13px;padding:14px 16px;background:linear-gradient(100deg,#F5F1ED,#F8FAFC 72%);border-bottom:1px solid #E4E9EF}
+.category-number{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:8px;background:#10233F;color:#D6BF82;font-size:10px;font-weight:800;letter-spacing:.5px}
+.category-heading h3{margin:0;color:#10233F;font-size:13px;font-weight:750}
+.category-heading p{margin:3px 0 0;color:#68778A;font-size:9px;line-height:1.5}
+.category-projects{padding:2px 16px}
+.project-entry{display:grid;grid-template-columns:22px minmax(0,1fr) 28px;gap:9px;align-items:start;padding:12px 0;border-bottom:1px solid #E9EDF1}
+.project-entry:last-child{border-bottom:0}
+.project-index{font-size:10px;font-weight:800;color:#8A634B;padding-top:1px}
+.project-content h4{font-size:11px;color:#203650;margin:0 0 3px;font-weight:750}
+.project-content p{font-size:9px;line-height:1.55;color:#617084;margin:0 0 5px}
+.project-tech{font-size:8px;line-height:1.5;color:#76513F;font-weight:700}
+.project-symbol{font-size:15px;color:#76513F;background:#F3ECE6;border:1px solid #183B63;border-radius:7px;width:28px;height:28px;display:grid;place-items:center}
+.project-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.project-title-row h4 {
+    margin: 0 0 3px;
+}
+
+.project-github-link {
+    color: #76513F;
+    font-size: 17px;
+    line-height: 1;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.project-github-link:hover {
+    color: #10233F;
+    transform: translateY(-2px);
+}
+.project-result{display:inline-block;margin-left:6px;padding:2px 6px;border:1px solid #183B63;border-radius:20px;color:#345474;font-size:7px;font-weight:800}
+@media(max-width:650px){.category-heading{padding:12px}.category-projects{padding:2px 12px}.project-entry{grid-template-columns:18px minmax(0,1fr) 25px;gap:7px}.project-symbol{width:25px;height:25px}}
+
+
+/* Balanced closing area: contact information and expertise share the available width */
+.contact-bottom{
+  margin-top:20px!important;
+  border:1px solid rgba(214,191,130,.42)!important;
+  border-radius:12px!important;
+  background:linear-gradient(112deg,#0B192C 0%,#102B49 58%,#173B5C 100%)!important;
+  box-shadow:0 12px 28px rgba(11,25,44,.10)!important;
+}
+.contact-bottom:before{
+  width:360px!important;height:190px!important;right:-95px!important;top:-115px!important;
+  border-color:rgba(214,191,130,.16)!important;
+}
+.contact-bottom-inner{
+  grid-template-columns:minmax(0,1.25fr) minmax(205px,.9fr) minmax(190px,.8fr)!important;
+  gap:28px!important;
+  align-items:stretch!important;
+  padding:30px 32px!important;
+}
+.contact-copy h2{font-size:22px!important;max-width:390px!important}
+.contact-copy p{line-height:1.8!important}
+.contact-details{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:12px!important;
+  padding-left:23px;
+  border-left:1px solid rgba(255,255,255,.15);
+  min-height:150px;
+}
+.contact-details > .contact-subhead,
+.contact-focus > .contact-subhead {
+    display: block !important;
+    font-family: Aptos, "Segoe UI", Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+    line-height: 1.4 !important;
+    color: #D6BF82 !important;
+    margin-bottom: 2px !important;
+}
+.contact-details>a,.contact-details>span{font-size:10px!important}
+.contact-details .contact-cta{margin-top:5px!important}
+.contact-focus{
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+  padding-left:22px;
+  border-left:1px solid rgba(255,255,255,.15);
+  min-height:150px;
+}
+.contact-focus>div{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#E1E8EF;
+  font-size:9px;
+  line-height:1.4;
+}
+.contact-focus>div i{color:#D6BF82;width:14px;text-align:center}
+.footer{
+  display:flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  flex-wrap:wrap!important;
+  gap:8px!important;
+  margin:12px 0 0!important;
+  padding:12px 10px 16px!important;
+  background:transparent!important;
+  color:#8290A0!important;
+  border-top:1px solid #DCE3EA;
+  font-size:8px!important;
+  letter-spacing:.65px!important;
+  text-transform:uppercase!important;
+}
+.footer .footer-brand{
+  font-size:15px;font-weight:850;letter-spacing:-1px;color:#10233F;
+}
+.footer .footer-copy{margin-left:8px;color:#9AA4B0}
+@media(max-width:850px){
+  .contact-bottom-inner{grid-template-columns:1fr 1fr!important}
+  .contact-copy{grid-column:1/-1}
+  .contact-details{padding-left:0;border-left:0}
+}
+@media(max-width:600px){
+  .contact-bottom-inner{grid-template-columns:1fr!important;padding:23px 19px!important;gap:22px!important}
+  .contact-copy{grid-column:auto}
+  .contact-details,.contact-focus{padding:0;border:0;min-height:0}
+  .contact-focus{padding-top:17px;border-top:1px solid rgba(255,255,255,.15)}
+  .footer{gap:6px!important;line-height:1.6}
+}
+
+
+/* =========================================================
+   FINAL DESIGN SYSTEM — executive, restrained and accessible
+   ========================================================= */
+:root{
+  --navy:#10233F;--deep:#091729;--blue:#294F78;--brown:#76513F;
+  --brown2:#A77B5D;--platinum:#C7B27D;--sand:#F4EEE9;
+  --paper:#F2F5F8;--ink:#26364A;--muted:#68788B;
+  --line:#D8E1EA;--section-border:#B9C9D8;
+  --shadow:0 9px 26px rgba(16,35,63,.055);
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{font-family:Aptos,"Segoe UI",Arial,sans-serif!important;font-size:14px;line-height:1.65;color:var(--ink);background:linear-gradient(180deg,#F5F7F9 0%,#EEF2F6 100%)}
+button,input,textarea,select{font:inherit}
+h1,h2,h3,h4,p{overflow-wrap:break-word}
+h1,h2,h3,.brand,.case h3,.job h3,.story b,.contact-copy h2,.sidecard h3{font-family:Aptos,"Segoe UI",Arial,sans-serif!important}
+h1{font-size:clamp(29px,3vw,37px);font-weight:750;letter-spacing:-.9px}
+h2{font-size:clamp(18px,1.8vw,21px);font-weight:720;letter-spacing:-.35px}
+.page{max-width:1200px}
+.profile,.section,.sidecard{border-color:#C4D1DE;border-radius:15px;box-shadow:var(--shadow)}
+.section{padding:27px 29px}
+.sectionhead{align-items:center;gap:12px}
+.sectionhead h2{line-height:1.35}
+.sectionhead h2:before{background:#F3ECE6;color:var(--brown)}
+.sectionhead:after{background:var(--brown2)}
+.eyebrow{color:var(--brown)!important}
+.hero{
+    background:linear-gradient(
+        112deg,
+        #244C70 0%,
+        #173B5C 45%,
+        #081629 100%
+    );
+}
+.hero-words b{font-family:Aptos,"Segoe UI",Arial,sans-serif!important;font-weight:750;letter-spacing:.4px}
+.roleline{font-size:14px;font-weight:650;color:#40536B}
+.meta{line-height:1.9}
+.btn{font-family:inherit;border-radius:6px;min-height:39px}
+.btn:focus-visible,.navlinks a:focus-visible,.menu:focus-visible,.topbtn:focus-visible{outline:3px solid var(--platinum);outline-offset:3px}
+.pill,.skilltag,.employer-tags span,.stack-chips span{border-color:#294F78}
+.pill{background:#F3F6F9;color:#294F78}
+.metric,.comp,.skillgroup,.story,.case,.support,.edu,.cert{border-color:#D2DDE7;box-shadow:0 2px 6px rgba(16,35,63,.025)}
+.metric{border-radius:8px}
+.compicon,.eduicon,.caseicon{background:var(--sand);color:var(--brown)!important}
+.comp b,.skillgroup h3,.edu b{color:#263D57}
+.skilltag{background:#F6F8FA;color:#36516F}
+.case{border-top:3px solid var(--brown2);border-radius:9px}
+.case:hover{border-color:#AFC0D1}
+.project-category{border-color:#C8D5E1;border-radius:9px}
+.category-heading{background:linear-gradient(100deg,#F5F0EC,#F7F9FB 78%)}
+.category-heading h3{font-size:13px;font-weight:750}
+.project-content h4{font-size:12px;line-height:1.45}
+.project-content p{font-size:10px;line-height:1.65}
+.project-tech{font-size:9px}
+.project-symbol{background:#F4EEE9;color:var(--brown);border-color:#294F78}
+#experience .career{display:block!important}
+#experience .career-note{margin:0 0 16px;padding:9px 13px;border-left:3px solid var(--brown2);background:#F8F4F1;border-radius:0 6px 6px 0;line-height:1.7}
+#experience .timeline{display:block!important;border:0!important;padding:0!important;margin:0!important}
+#experience .timeline .job{margin:0 0 14px!important;padding:16px 18px!important;border:1px solid #D2DDE7!important;border-radius:10px!important;background:#fff!important;box-shadow:0 2px 7px rgba(16,35,63,.025)!important}
+#experience .timeline .job:last-child{margin-bottom:0!important}
+#experience .timeline .job .org-head{display:block!important;padding:0 0 8px!important;margin:0 0 9px!important;border-bottom:1px solid #E2E8EF!important}
+#experience .timeline .job .org-name{font-size:13px!important;color:#245789!important;font-weight:750!important}
+#experience .timeline .job .role-track{margin:0 0 10px!important}
+#experience .timeline .job .role-step{padding:7px 10px 8px 12px!important}
+#experience .timeline .job .role-step strong{font-size:11px!important;font-weight:700!important;color:#263D57!important}
+#experience .timeline .job .role-step.current strong{color:var(--brown)!important}
+#experience .timeline .job .role-dates{font-size:9px!important}
+#experience .timeline .job p,#experience .timeline .job li{font-size:10px;line-height:1.65}
+.contribution-line{background:#F8F4F1;border-left-color:var(--brown2)}
+.career-story{grid-template-columns:repeat(3,minmax(0,1fr))}
+.story{border-radius:8px}
+.contact-bottom{border:1px solid rgba(199,178,125,.45);border-radius:12px;background:linear-gradient(112deg,#091729 0%,#102B49 62%,#173B5C 100%);box-shadow:0 10px 25px rgba(11,25,44,.09)}
+.contact-bottom-inner{grid-template-columns:minmax(0,1.2fr) minmax(190px,.9fr) minmax(190px,.85fr);gap:25px;align-items:start;padding:30px 32px}
+.contact-copy h2{font-size:clamp(21px,2vw,25px);line-height:1.25}
+.contact-details,.contact-focus{min-width:0}
+.contact-details a,.contact-details>span,.contact-focus>div{overflow-wrap:anywhere}
+.contact-details .contact-cta{width:max-content;max-width:100%;white-space:normal}
+.footer{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:14px 10px 18px;background:transparent;color:#8290A0;border-top:1px solid #D8E1EA;font-size:8px;letter-spacing:.55px;text-transform:uppercase}
+.footer .footer-brand{font-size:15px;font-weight:850;color:var(--navy)}
+.topbtn{background:var(--navy)}
+.navlinks a{font-size:10px}
+.navlinks a.active{color:var(--navy);border-color:var(--brown2)}
+.sidecard h3{font-family:inherit!important}
+.side-note{color:#78879A}
+img{max-width:100%}
+@media(max-width:900px){.contact-bottom-inner{grid-template-columns:1fr 1fr}.contact-copy{grid-column:1/-1}.contact-details{padding-left:0;border-left:0}.contact-focus{padding-left:18px}}
+@media(max-width:650px){
+ .page{padding:0 12px}.section{padding:21px 17px}.profilebody{padding-left:18px;padding-right:18px}
+ .profileline{display:block}.actions{margin-top:13px}
+ .career-story{grid-template-columns:1fr}
+ .contact-bottom-inner{grid-template-columns:1fr;padding:23px 19px;gap:19px}
+ .contact-copy{grid-column:auto}.contact-details,.contact-focus{padding:0;border:0;min-height:0}
+ .contact-focus{padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}
+ .footer{font-size:7px;line-height:1.7}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{
+ body{background:#fff!important;color:#111}.topbar,.topbtn,.actions{display:none!important}
+ .page{max-width:100%;margin:0;padding:0}.profile,.section,.sidecard,.job,.case{box-shadow:none!important;break-inside:avoid}
+ .grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:10px}.maincol,.sidebar{gap:10px}
+ .contact-bottom{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+
+.skip-link{position:absolute;left:12px;top:-50px;z-index:100;background:#fff;color:var(--navy);padding:9px 12px;border:2px solid var(--navy);border-radius:5px;font-size:12px;font-weight:700}
+.skip-link:focus{top:10px}
+#main-content{position:relative;top:-88px;height:0;scroll-margin-top:88px}
+
+
+/* Replace project category numbers with restrained, meaningful icons */
+.category-number{
+  width:36px!important;
+  height:36px!important;
+  border-radius:9px!important;
+  background:#10233F!important;
+  color:#D6BF82!important;
+  border:1px solid #183B63!important;
+  font-size:15px!important;
+  box-shadow:0 2px 5px rgba(16,35,63,.10);
+}
+.category-number i{font-size:15px;line-height:1}
+
+
+/* Icon-led project rows: no alphabetic or numeric list markers */
+.project-entry{
+  grid-template-columns:28px minmax(0,1fr)!important;
+  align-items:start!important;
+}
+.project-entry>.project-symbol{
+  grid-column:1;
+  grid-row:1;
+  margin-top:1px;
+  color:#76513F!important;
+  background:#F3ECE6!important;
+  border:1px solid #183B63!important;
+  border-radius:7px!important;
+  width:28px!important;
+  height:28px!important;
+  display:grid!important;
+  place-items:center!important;
+  font-size:13px!important;
+}
+.project-entry>.project-content{grid-column:2;grid-row:1;min-width:0}
+.project-index{display:none!important}
+.category-number{
+  font-size:0!important;
+  color:transparent!important;
+}
+.category-number i{font-size:15px!important;color:#D6BF82!important}
+@media(max-width:650px){
+  .project-entry{grid-template-columns:26px minmax(0,1fr)!important}
+  .project-entry>.project-symbol{width:26px!important;height:26px!important}
+}
+
+
+/* Sophisticated section headings: no numeric labels, icon-led identity */
+.maincol{counter-reset:none!important}
+.maincol>.section{counter-increment:none!important}
+.sectionhead h2{
+  display:flex!important;
+  align-items:center!important;
+  gap:11px!important;
+}
+.sectionhead h2:before{
+  content:none!important;
+  display:none!important;
+}
+.sectionhead h2 i{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex:0 0 31px!important;
+  width:31px!important;
+  height:31px!important;
+  box-sizing:border-box!important;
+  border-radius:8px!important;
+  background:linear-gradient(145deg,#F5F0EB 0%,#EAEFF4 100%)!important;
+  border:1px solid #183B63!important;
+  color:#76513F!important;
+  font-size:13px!important;
+  box-shadow:0 2px 5px rgba(16,35,63,.055)!important;
+}
+.sectionhead:after{
+  width:72px!important;
+  height:2px!important;
+  background:linear-gradient(90deg,#76513F,#C6A88E)!important;
+}
+
+
+/* Project entries are visually nested under each focus-area heading */
+.project-category .category-projects{
+  padding:10px 18px 10px 34px!important;
+  background:#FCFDFE;
+}
+.project-category .project-entry{
+  position:relative;
+  margin:0 0 7px 8px!important;
+  padding:10px 12px!important;
+  border:1px solid #E7EBF0!important;
+  border-left:3px solid #D6BF82!important;
+  border-radius:8px!important;
+  background:linear-gradient(100deg,#FAF8F5 0%,#FFFFFF 42%)!important;
+  box-shadow:0 1px 2px rgba(16,35,63,.035);
+}
+.project-category .project-entry:last-child{margin-bottom:0!important}
+.project-category .project-entry>.project-symbol{
+  margin-top:1px;
+  box-shadow:0 1px 2px rgba(16,35,63,.07);
+}
+.project-category .project-content h4{margin-bottom:4px}
+@media(max-width:650px){
+  .project-category .category-projects{padding:9px 10px 9px 19px!important}
+  .project-category .project-entry{margin-left:5px!important;padding:9px 9px!important}
+}
+
+
+
+/* Single-column portfolio layout: all sections use the full page width */
+.grid{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  gap:17px!important;
+  align-items:stretch!important;
+}
+.maincol,.sidebar{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  width:100%!important;
+  gap:17px!important;
+}
+.sidebar .sidecard{
+  width:100%!important;
+  min-width:0!important;
+}
+@media print{
+  .grid,.maincol,.sidebar{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:10px!important;
+  }
+}
+
+
+
+/* Refined two-column checklist rows inside the full-width focus cards */
+.sidebar .focuslist{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  column-gap:22px!important;
+  row-gap:9px!important;
+  margin-top:13px!important;
+}
+.sidebar .focuslist>div{
+  display:flex!important;
+  align-items:center!important;
+  gap:10px!important;
+  min-height:34px!important;
+  padding:7px 11px!important;
+  border:1px solid #E8ECF1!important;
+  border-radius:7px!important;
+  background:linear-gradient(100deg,#FAFBFC 0%,#FFFFFF 100%)!important;
+  box-sizing:border-box!important;
+}
+.sidebar .focuslist>div>i{
+  flex:0 0 17px!important;
+  width:17px!important;
+  height:17px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  border-radius:50%!important;
+  background:#F2EEE6!important;
+  color:#8B7051!important;
+  font-size:9px!important;
+}
+.sidebar .focuslist>div>span{
+  line-height:1.45!important;
+}
+.sidebar .sidecard{
+  padding:17px 19px!important;
+}
+@media(max-width:620px){
+  .sidebar .focuslist{
+    grid-template-columns:minmax(0,1fr)!important;
+    row-gap:7px!important;
+  }
+  .sidebar .sidecard{padding:14px!important}
+}
+
+
+
+/* Indented responsibility tabs: subordinate tasks beneath each employer summary */
+.timeline .job ul{
+  list-style:none!important;
+  margin:9px 0 10px 18px!important;
+  padding:7px 12px 7px 15px!important;
+  border-left:2px solid #D6BF82!important;
+  border-radius:0 7px 7px 0!important;
+  background:linear-gradient(90deg,#F8F6F1 0%,#FCFDFE 100%)!important;
+}
+.timeline .job ul li{
+  position:relative!important;
+  margin:4px 0!important;
+  padding-left:12px!important;
+  line-height:1.5!important;
+}
+.timeline .job ul li:before{
+  content:"›"!important;
+  position:absolute!important;
+  left:0!important;
+  top:0!important;
+  color:#947653!important;
+  font-weight:800!important;
+}
+
+
+
+/* Clean, neutral responsibility sub-list treatment */
+.timeline .job ul{
+  background:#FFFFFF!important;
+  border-left:2px solid #D9E1E9!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.timeline .job ul li:before{
+  color:#526A83!important;
+}
+
+
+
+/* Project cards arranged in two parallel columns within each full-width category */
+#projects .category-projects{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:10px 12px!important;
+  padding:12px 16px 15px!important;
+  align-items:stretch!important;
+}
+#projects .project-entry{
+  display:grid!important;
+  grid-template-columns:28px minmax(0,1fr)!important;
+  gap:10px!important;
+  align-items:start!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:12px!important;
+  border:1px solid #E4E9EF!important;
+  border-left:3px solid #D6BF82!important;
+  border-radius:8px!important;
+  background:#FFFFFF!important;
+  box-shadow:0 1px 3px rgba(16,35,63,.035)!important;
+}
+#projects .project-entry:last-child{border-bottom:1px solid #E4E9EF!important}
+#projects .project-symbol{
+  width:28px!important;
+  height:28px!important;
+  margin:0!important;
+  font-size:14px!important;
+}
+#projects .project-content{min-width:0!important}
+#projects .project-content h4{font-size:11px!important;line-height:1.4!important}
+#projects .project-content p{font-size:9px!important;line-height:1.55!important}
+#projects .project-tech{font-size:8px!important;line-height:1.55!important}
+@media(max-width:650px){
+  #projects .category-projects{
+    grid-template-columns:minmax(0,1fr)!important;
+    padding:10px 12px 12px!important;
+    gap:8px!important;
+  }
+}
+/* Banner headline and subtitle refinement */
+.hero-words b {
+    font-size: 21px !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.3px !important;
+    color: #FFFFFF !important;
+}
+
+.hero-words span {
+    display: inline-block;
+    font-size: 11px !important;
+    font-weight: 750 !important;
+    letter-spacing: 1.5px !important;
+    color: #C7B27D !important;
+}
+
+@media (max-width: 650px) {
+    .hero-words b {
+        font-size: 14px !important;
+    }
+
+    .hero-words span {
+        font-size: 8px !important;
+        letter-spacing: 1px !important;
+    }
+}
+/* Consistent typography across the entire portfolio */
+html, body, body * {
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+}
+.project-symbol.postman-symbol img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+filter: grayscale(1) sepia(.35) saturate(1.2)
+        hue-rotate(345deg) brightness(.90);
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="topbar">
+<nav class="nav" aria-label="Primary navigation">
+<a class="brand" href="#home">Rochak Wadhwa<span> | QA</span></a>
+<button class="menu" id="menu" type="button" aria-controls="navlinks" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+<div class="navlinks" id="navlinks">
+<a href="#profile">PROFILE</a><a href="#experience">EXPERIENCE</a><a href="#competencies">COMPETENCIES</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#credentials">CREDENTIALS</a><a class="contact-link" href="#contact">CONTACT</a>
+</div>
+</nav>
+</header>
+<main class="page" id="home">
+<div id="main-content" tabindex="-1"></div>
+<section class="profile" id="profile">
+<div class="hero"><div class="hero-grid"></div><div class="hero-words"><b>Engineering trust through Quality</b><span>QUALITY ENGINEERING · DATA · AUTOMATION</span></div></div>
+<div class="profilebody">
+<div class="avatar"><img id="photo" src="profile.jpg" alt="Rochak Wadhwa profile photograph"><span id="initials">RW</span></div>
+<div class="profileline">
+<div>
+<h1>Rochak Wadhwa</h1>
+<div class="roleline">Senior Quality Engineer | Data Validation, API Testing &amp; Automation</div>
+<div class="meta"><i class="fa-solid fa-location-dot"></i> India &nbsp;·&nbsp; <i class="fa-solid fa-briefcase"></i> Quality Engineering &nbsp;·&nbsp; <i class="fa-solid fa-layer-group"></i> Enterprise Products</div>
+</div>
+<div class="actions">
+<a class="btn primary" href="resume.pdf" download><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+<a class="btn"
+   href="https://www.linkedin.com/in/rochakwadhwa"
+   target="_blank"
+   rel="noopener noreferrer">
+   <i class="fa-brands fa-linkedin"></i> LinkedIn profile
+</a>
+
+<a class="btn"
+   href="https://github.com/wadhwarochak"
+   target="_blank"
+   rel="noopener noreferrer">
+   <i class="fa-brands fa-github"></i> GitHub projects
+</a>
+</div>
+</div>
+<div class="pills" aria-label="Professional strengths"><span class="pill">14+ Years Experience</span><span class="pill">Enterprise QA</span><span class="pill">Data Quality</span><span class="pill">API Automation</span><span class="pill">AWS &amp; CI/CD</span></div>
+</div>
+</section>
+
+<div class="grid">
+<div class="maincol">
+<section class="section" id="highlights">
+<div class="sectionhead"><h2><i class="fa-solid fa-compass"></i> Professional Snapshot</h2><span class="eyebrow">Executive overview</span></div>
+<div class="metrics">
+<div class="metric"><i class="fa-solid fa-building"></i><b>Enterprise QA</b><span>14+ years across software quality</span></div>
+<div class="metric"><i class="fa-solid fa-database"></i><b>Data Quality</b><span>SQL, ETL and validation</span></div>
+<div class="metric"><i class="fa-solid fa-code-branch"></i><b>Automation</b><span>Python, API and CI/CD</span></div>
+<div class="metric"><i class="fa-solid fa-cloud"></i><b>Cloud QA</b><span>AWS and infrastructure testing</span></div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="sectionhead"><h2><i class="fa-solid fa-user-tie"></i> Professional Profile</h2><span class="eyebrow">About</span></div>
+<p class="intro">Quality Engineering professional with 14+ years of experience spanning enterprise software, product quality and data-centric environments. Brings a foundation in functional testing, test analysis and defect investigation, complemented by hands-on work in SQL, API testing, Python automation, ETL validation and AWS. Recent engineering projects extend this experience into multi-source data pipelines, cloud infrastructure checks, CI workflows and AI/LLM testing.</p>
+</section>
+
+<section class="section" id="experience">
+<div class="sectionhead"><h2><i class="fa-solid fa-briefcase"></i> Career Experience</h2><span class="eyebrow">Professional journey</span></div>
+<div class="career">
+<div class="career-note">A progression across enterprise software, data-centric products and quality engineering — combining product knowledge with hands-on validation and automation.</div>
+<div class="timeline">
+<article class="job">
+  <div class="org-head"><div class="org-name">HCL Technologies</div></div>
+  <div class="role-track" aria-label="Role at HCL Technologies">
+    <div class="role-step current"><strong>Senior Technical Lead</strong><span class="role-dates">Aug 2021 – Jan 2025</span></div>
+  </div>
+  <div class="employer-tags"><span>Functional QA</span><span>SQL</span><span>Data Validation</span></div>
+  <p>Enterprise software quality engineering, functional validation and data-driven testing.</p>
+  <ul><li>Validate application workflows and data outcomes.</li><li>Use SQL and structured test practices for investigation and defect verification.</li></ul><div class="contribution-line"><b>Contribution focus</b><span>Application workflow validation · SQL-based investigation · Defect verification</span></div>
+</article>
+<article class="job promoted">
+  <div class="org-head"><div class="org-name">Dataguise</div></div><div class="employer-tags"><span>Hadoop</span><span>Hive</span><span>Data Quality</span><span>SQL</span></div>
+  <div class="role-track" aria-label="Roles at Dataguise">
+    <div class="role-step current"><strong>Technical Lead - QA</strong><span class="role-dates">Dec 2018 – Aug 2021</span></div>
+    <div class="role-step"><strong>Senior Software QA Engineer</strong><span class="role-dates">Jan 2017 – Dec 2018</span></div>
+    <div class="role-step"><strong>Software QA Engineer</strong><span class="role-dates">Sep 2015 – Jan 2017</span></div>
+  </div>
+  <p>Quality assurance for a data-focused product, with exposure to Hadoop/Hive-related environments.</p>
+  <ul><li>Tested product capabilities in a big-data ecosystem.</li><li>Supported data-oriented validation and defect investigation.</li></ul><div class="contribution-line"><b>Contribution focus</b><span>Big-data product testing · Hadoop/Hive environment exposure · Data-focused validation</span></div>
+</article>
+<article class="job">
+  <div class="org-head"><div class="org-name">Edifecs</div></div><div class="employer-tags"><span>Enterprise Product QA</span><span>Functional Testing</span></div>
+  <div class="role-track" aria-label="Role at Edifecs">
+    <div class="role-step current"><strong>Associate Product Support Specialist</strong><span class="role-dates">Feb 2014 – Sep 2015</span></div>
+  </div>
+  <p>Enterprise product testing, functional quality validation and release support.</p>
+  <ul>
+    <li>Executed functional and regression testing across enterprise product workflows.</li>
+    <li>Analysed requirements, reproduced defects and verified fixes ahead of releases.</li>
+    <li>Collaborated with development and product teams to support release quality.</li>
+  </ul>
+  <div class="contribution-line"><b>Contribution focus</b><span>Enterprise product testing · Functional quality validation · Release support</span></div>
+</article>
+<article class="job promoted">
+  <div class="org-head"><div class="org-name">Infosys Limited</div></div><div class="employer-tags"><span>Enterprise Software</span><span>Quality Assurance</span></div>
+  <div class="role-track" aria-label="Roles at Infosys">
+    <div class="role-step current"><strong>Senior Systems Engineer</strong><span class="role-dates">Dec 2012 – Feb 2014</span></div>
+    <div class="role-step"><strong>Systems Engineer</strong><span class="role-dates">Mar 2011 – Dec 2012</span></div>
+    <div class="role-step"><strong>Systems Engineer – Trainee</strong><span class="role-dates">Nov 2010 – Mar 2011</span></div>
+  </div>
+  <p>Enterprise software delivery, engineering practices and client-focused project execution.</p>
+  <ul>
+    <li>Performed software testing and validation against functional and business requirements.</li>
+    <li>Investigated issues, documented defects and supported verification of corrective changes.</li>
+    <li>Worked with project teams to maintain quality across delivery and release activities.</li>
+  </ul>
+  <div class="contribution-line"><b>Contribution focus</b><span>Enterprise software delivery · Engineering practices · Client-focused execution</span></div>
+</article>
+</div>
+</div>
+<div class="career-story" aria-label="Quality engineering contribution themes">
+<div class="story"><b>Understand the risk</b><span>Translate product behaviour and business rules into structured test coverage, with attention to critical workflows and edge cases.</span></div>
+<div class="story"><b>Trace the data</b><span>Use SQL and data-focused validation to investigate results, verify expected behaviour and support evidence-led defect analysis.</span></div>
+<div class="story"><b>Improve repeatability</b><span>Extend quality practices through API checks, Python automation and CI workflows that make validation easier to rerun.</span></div>
+</div>
+
+</section>
+
+<section class="section" id="competencies">
+<div class="sectionhead"><h2><i class="fa-solid fa-bullseye"></i> Core Competencies</h2><span class="eyebrow">What I deliver</span></div>
+<div class="competencies">
+<div class="comp"><div class="compicon"><i class="fa-solid fa-shield-halved"></i></div><div><b>Quality Engineering</b><span>Test planning, functional validation, defect analysis and release confidence.</span></div></div>
+<div class="comp"><div class="compicon"><i class="fa-solid fa-table-list"></i></div><div><b>Data Quality &amp; ETL</b><span>Source-to-target checks, reconciliation, transformation and SQL validation.</span></div></div>
+<div class="comp"><div class="compicon"><i class="fa-solid fa-plug"></i></div><div><b>API &amp; Backend Testing</b><span>REST API scenarios, request/response assertions and integration checks.</span></div></div>
+<div class="comp"><div class="compicon"><i class="fa-solid fa-gears"></i></div><div><b>Test Automation</b><span>Reusable Python test frameworks and repeatable automated execution.</span></div></div>
+<div class="comp"><div class="compicon"><i class="fa-solid fa-cloud"></i></div><div><b>Cloud &amp; Infrastructure QA</b><span>AWS service validation, cloud data workflows and infrastructure checks.</span></div></div>
+<div class="comp"><div class="compicon"><i class="fa-solid fa-arrows-rotate"></i></div><div><b>Continuous Delivery</b><span>Git workflows, CI pipelines and automated quality gates.</span></div></div>
+</div>
+</section>
+
+<section class="section" id="skills">
+<div class="sectionhead"><h2><i class="fa-solid fa-screwdriver-wrench"></i> Technical Expertise</h2><span class="eyebrow">Technology landscape</span></div>
+<div class="skills">
+<div class="skillgroup"><h3><i class="fa-solid fa-code"></i> Programming &amp; Scripting</h3><div class="skilltags"><span class="skilltag">Python</span><span class="skilltag">SQL</span><span class="skilltag">Bash</span></div></div>
+<div class="skillgroup"><h3><i class="fa-solid fa-vial"></i> Testing &amp; Automation</h3><div class="skilltags"><span class="skilltag">Pytest</span><span class="skilltag">Postman</span><span class="skilltag">Newman</span><span class="skilltag">Functional Testing</span><span class="skilltag">Data QA</span></div></div>
+<div class="skillgroup"><h3><i class="fa-solid fa-database"></i> Data &amp; Databases</h3><div class="skilltags"><span class="skilltag">ETL Testing</span><span class="skilltag">PySpark</span><span class="skilltag">Hive</span><span class="skilltag">MySQL</span><span class="skilltag">SQL Server</span><span class="skilltag">PostgreSQL</span></div></div>
+<div class="skillgroup"><h3><i class="fa-solid fa-cloud"></i> AWS &amp; DevOps</h3><div class="skilltags"><span class="skilltag">S3</span><span class="skilltag">Glue</span><span class="skilltag">Athena</span><span class="skilltag">Lambda</span><span class="skilltag">CloudWatch</span><span class="skilltag">Git</span><span class="skilltag">GitHub Actions</span></div></div>
+<div class="skillgroup"><h3><i class="fa-solid fa-chart-column"></i> Analytics</h3><div class="skilltags"><span class="skilltag">Power BI</span><span class="skilltag">Excel</span><span class="skilltag">Data Analysis</span></div></div>
+<div class="skillgroup"><h3><i class="fa-solid fa-laptop"></i> Engineering Practices</h3><div class="skilltags"><span class="skilltag">CI/CD</span><span class="skilltag">Linux</span><span class="skilltag">Test Design</span><span class="skilltag">Defect Management</span></div></div>
+</div>
+</section>
+
+<section class="section" id="projects">
+<div class="sectionhead"><h2><i class="fa-solid fa-diagram-project"></i> Engineering Projects</h2><span class="eyebrow">Three focus areas · Selected work</span></div>
+
+<div class="project-category">
+  <div class="category-heading"><span class="category-number" aria-hidden="true"><i class="fa-solid fa-brain"></i></span><div><h3>AI-LLM Evaluation</h3><p>AI model evaluation, LLM testing and intelligent quality validation.</p></div></div>
+  <div class="category-projects">
+    <article class="project-entry"><i class="fa-brands fa-aws project-symbol"></i><div class="project-content"><h4>AWS ETL Testing Framework</h4><p>Designed to validate batch data movement, transformation rules, source-to-target reconciliation and processed Parquet outputs.</p><div class="project-tech">Python · SQL · AWS Glue · S3 · Athena · Pytest</div></div></article>
+    <article class="project-entry"><i class="fa-brands fa-python project-symbol"></i><div class="project-content"><h4>Python ETL Automation Framework</h4><p>A reusable multi-source pipeline for CSV, JSON, REST APIs, MySQL and SQL Server, with incremental ingestion, duplicate handling and data-quality checks.</p><div class="project-tech">Python · SQLAlchemy · MySQL · SQL Server · FastAPI · Pytest</div></div></article>
+  </div>
+</div>
+
+<div class="project-category">
+  <div class="category-heading"><span class="category-number" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></span><div><h3><h3>Quality Assurance</h3></h3><p>API validation, database testing and end-to-end data quality assurance.</p></div></div>
+  <div class="category-projects">
+    <article class="project-entry"><i class="fa-solid fa-code project-symbol"></i><div class="project-content"><h4>API Testing Framework – Python &amp; Pytest</h4><p>A maintainable API test suite using reusable fixtures, request handling, response assertions and positive and negative scenarios.</p><div class="project-tech">Python · Pytest · Requests · GitHub Actions</div></div></article>
+<article class="project-entry">
+<span class="project-symbol postman-symbol">
+    <img src="https://voyager.postman.com/logo/postman-logo-icon-orange.svg"
+         alt="Postman">
+</span>
+    <div class="project-content">
+<div class="project-title-row">
+    <h4>Postman &amp; Newman API Testing</h4>
+    <a href="https://github.com/wadhwarochak/QA-API-Testing-Postman"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-github-link"
+       aria-label="View Postman API Testing project on GitHub"
+       title="View on GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div>
+        <p>Automated REST API testing with JavaScript assertions, positive and negative scenarios, environment-based execution, and CI/CD integration.</p>
+        <div class="project-tech">Postman · Newman · REST APIs · GitHub Actions</div>
+    </div>
+</article>
+  </div>
+</div>
+
+<div class="project-category">
+  <div class="category-heading"><span class="category-number" aria-hidden="true"><i class="fa-solid fa-code"></i></span><div><h3>Software Engineering</h3><p>Framework development, database analytics, infrastructure monitoring and CI/CD automation.</p></div></div>
+  <div class="category-projects">
+    <article class="project-entry"><i class="fa-solid fa-brain project-symbol"></i><div class="project-content"><h4>AI &amp; LLM Testing Framework</h4><p>A Python-based test framework exploring structured, repeatable checks of AI and LLM application behaviour.</p><div class="project-tech">Python · Pytest <span class="project-result">9 tests passed locally</span></div></div></article>
+    <article class="project-entry"><i class="fa-brands fa-aws project-symbol"></i><div class="project-content"><h4>AWS Infrastructure Testing</h4><p>Automated checks for AWS infrastructure, including S3 configuration and resource-level validation.</p><div class="project-tech">AWS · Python · Pytest <span class="project-result">12 S3 tests passed</span></div></div></article>
+    <article class="project-entry"><i class="fa-brands fa-linux project-symbol"></i><div class="project-content"><div class="project-title-row">
+    <h4>Bash Linux Operations Automation</h4>
+    <a href="https://github.com/wadhwarochak/Bash-Linux-Operations-Automation"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-github-link"
+       aria-label="View Bash Linux Operations Automation on GitHub"
+       title="View on GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div><p>Developed Bash utilities to automate Linux server health checks, monitor system resources & clean logs.</p><div class="project-tech">Bash · Linux · Amazon EC2</div></div></article>
+    <article class="project-entry"><i class="fa-brands fa-github project-symbol"></i><div class="project-content"><div class="project-title-row">
+    <h4>GitHub Actions CI/CD Pipeline</h4>
+    <a href="https://github.com/wadhwarochak/CICD-GitHub-Actions-AWS"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="project-github-link"
+       aria-label="View GitHub Actions CI/CD Pipeline on GitHub"
+       title="View on GitHub">
+        <i class="fa-brands fa-github"></i>
+    </a>
+</div><p>A repeatable CI workflow that runs project checks and automated tests through GitHub Actions.</p><div class="project-tech">Git · GitHub Actions · Python · Pytest</div></div></article>
+  </div>
+</div>
+
+<div class="arch"><h3><i class="fa-solid fa-diagram-project"></i> Illustrative ETL quality workflow</h3><div class="flow"><span>Source systems</span><i class="fa-solid fa-arrow-right"></i><span>Extract</span><i class="fa-solid fa-arrow-right"></i><span>Transform</span><i class="fa-solid fa-arrow-right"></i><span>Load</span><i class="fa-solid fa-arrow-right"></i><span>Validate</span></div></div>
+
+</section>
+
+<section class="section" id="credentials">
+<div class="sectionhead"><h2><i class="fa-solid fa-graduation-cap"></i> Education &amp; Credentials</h2><span class="eyebrow">Professional development</span></div>
+<div class="education">
+<div class="edu"><div class="eduicon"><i class="fa-solid fa-user-graduate"></i></div><div><b>Bachelor of Technology</b><span>Kurukshetra University, Kurukshetra | 2006-10 | 71%</span></div></div>
+<div class="edu"><div class="eduicon"><i class="fa-solid fa-award"></i></div><div><b>Master of Business Administration</b><span>Maharshi Dayanand University, Rohtak | 2011-13 | 74%</span></div></div>
+</div>
+<div class="certificates">
+<div class="cert"><i class="fa-solid fa-certificate"></i> 2 x ISTQB certifications</div>
+<div class="cert"><i class="fa-solid fa-medal"></i> 2 x HackerRank Gold Badge</div>
+<div class="cert"><i class="fa-solid fa-database"></i> SQL Superstar · TrendyTech</div>
+<div class="cert"><i class="fa-solid fa-code"></i> LeetCode SQL 50 Badge</div>
+</div>
+</section>
+</div>
+
+<aside class="sidebar">
+<section class="sidecard">
+<h3><i class="fa-solid fa-bullseye"></i> Areas of Focus</h3>
+<div class="focuslist"><div><i class="fa-solid fa-check"></i><span>Data quality and source-to-target validation</span></div><div><i class="fa-solid fa-check"></i><span>API and backend testing</span></div><div><i class="fa-solid fa-check"></i><span>Test automation and CI/CD</span></div><div><i class="fa-solid fa-check"></i><span>AWS and cloud data workflows</span></div><div><i class="fa-solid fa-check"></i><span>SQL-driven analysis and investigation</span></div></div>
+</section>
+<section class="sidecard">
+<h3><i class="fa-solid fa-star"></i> Professional Approach</h3>
+<div class="focuslist"><div><i class="fa-solid fa-check"></i><span>Risk-based and structured testing</span></div><div><i class="fa-solid fa-check"></i><span>Evidence-led defect investigation</span></div><div><i class="fa-solid fa-check"></i><span>Practical, reusable automation</span></div><div><i class="fa-solid fa-check"></i><span>Continuous technical upskilling</span></div></div>
+</section>
+<section class="sidecard">
+<h3><i class="fa-solid fa-file-arrow-down"></i> Resume</h3>
+<p class="intro">Prefer a concise, downloadable summary?</p>
+<a class="btn primary" style="margin-top:12px" href="resume.pdf" download><i class="fa-solid fa-download"></i> Download PDF</a>
+
+</section>
+</aside>
+</div>
+
+<section class="contact-bottom" id="contact">
+  <div class="contact-bottom-inner">
+    <div class="contact-copy">
+      <span class="contact-eyebrow">LET'S CONNECT</span>
+      <h2>Building quality into every experience.</h2>
+      <p>For senior quality engineering opportunities, collaboration, or conversations around data quality, API automation and cloud testing, I'd be pleased to connect.</p>
+    </div>
+    <div class="contact-details">
+      <span class="contact-subhead">CONTACT DETAILS</span>
+<a href="mailto:rochak.wadhwa@gmail.com">
+  <i class="fa-solid fa-envelope"></i>
+  <span>rochak.wadhwa@gmail.com</span>
+</a>
+
+<a href="https://www.linkedin.com/in/rochakwadhwa"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="fa-brands fa-linkedin"></i>
+  <span>LinkedIn Profile</span>
+</a>
+
+<a href="https://github.com/wadhwarochak"
+   target="_blank"
+   rel="noopener noreferrer">
+  <i class="fa-brands fa-github"></i>
+  <span>GitHub Profile</span>
+</a>
+      <span><i class="fa-solid fa-location-dot"></i><span>India</span></span>
+<a class="contact-cta"
+   href="https://wa.me/919315322226"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Start a conversation on WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
+    Start a conversation
+
+</a>
+    </div>
+<div class="contact-focus">
+  <span class="contact-subhead">AREAS OF EXPERTISE</span>
+  <div><i class="fa-solid fa-brain"></i> AI &amp; LLM Evaluation</div>
+  <div><i class="fa-solid fa-database"></i> Data Quality &amp; ETL</div>
+  <div><i class="fa-solid fa-code"></i> API Testing &amp; Automation</div>
+  <div><i class="fa-solid fa-cloud"></i> AWS &amp; Cloud QA</div>
+  <div><i class="fa-solid fa-gears"></i> CI/CD &amp; Quality Engineering</div>
+</div>
+</section>
+<footer class="footer"><span class="footer-separator">·</span><span>Rochak Wadhwa - QUALITY ENGINEERING / DATA QUALITY / AUTOMATION</span></span></footer>
+</main>
+<button class="topbtn" id="topbtn" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const photo=document.getElementById('photo');
+photo.addEventListener('load',()=>{photo.style.display='block';document.getElementById('initials').style.display='none';});
+photo.addEventListener('error',()=>{photo.style.display='none';});
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.innerHTML=open?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.innerHTML='<i class="fa-solid fa-bars"></i>';}));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus();}}));
+const anchors=[...nav.querySelectorAll('a[href^="#"]')];
+if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)anchors.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-25% 0px -65% 0px'});document.querySelectorAll('main section[id]').forEach(section=>observer.observe(section));}
+const topbtn=document.getElementById('topbtn');
+window.addEventListener('scroll',()=>topbtn.classList.toggle('show',window.scrollY>420));
+topbtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
